@@ -1,4 +1,4 @@
-```markdown
+
 # Pruning e Quantização de uma CNN para Reconhecimento de Comandos de Voz
 
 Projeto da 3ª Unidade da disciplina **Inteligência Artificial (DCA3606 · UFRN)** — Tema 4: *Otimização e Eficiência Computacional*.
