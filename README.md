@@ -3,6 +3,11 @@
 
 Projeto da 3ª Unidade da disciplina **Inteligência Artificial (DCA3606 · UFRN)** — Tema 4: *Otimização e Eficiência Computacional*.
 
+| Alunos | Matrícula |
+| César Henrique Tittoto Melo | 20210061615 |
+| Deyvid Alexandre Nunes de Macedo | 20230029811 |
+| Victor de Alcantara Gouveia | 20220017835 |
+
 ## Sobre o Projeto
 Este notebook avalia experimentalmente estratégias de compressão de redes neurais aplicadas a uma CNN compacta para *keyword spotting* (classificação de 10 comandos de voz do dataset **Google Speech Commands v0.02** via espectrogramas log-Mel):
 
