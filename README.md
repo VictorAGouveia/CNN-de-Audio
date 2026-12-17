@@ -36,7 +36,6 @@ As configurações são comparadas em condições equivalentes (CPU com 1 thread
    ```bash
    pip install torch torchaudio numpy pandas matplotlib scikit-learn soundfile jupyter
 
-```
 
 2. No notebook, ajuste os caminhos `DATA_ROOT`, `OUT_DIR`, `TAR_PATH` e `CACHE` (definidos por padrão em `/content/`) para diretórios locais.
 3. Inicie o Jupyter e execute as células sequencialmente:
@@ -44,9 +43,6 @@ As configurações são comparadas em condições equivalentes (CPU com 1 thread
 jupyter notebook
 
 ```
-
-
-
 ---
 
 ## Estrutura do Notebook
