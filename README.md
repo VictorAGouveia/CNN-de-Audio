@@ -33,10 +33,9 @@ As configurações são comparadas em condições equivalentes (CPU com 1 thread
 
 ### Opção 2: Execução Local
 1. Instale as dependências necessárias (Python 3):
-   ```bash
+```bash
    pip install torch torchaudio numpy pandas matplotlib scikit-learn soundfile jupyter
-
-
+```
 2. No notebook, ajuste os caminhos `DATA_ROOT`, `OUT_DIR`, `TAR_PATH` e `CACHE` (definidos por padrão em `/content/`) para diretórios locais.
 3. Inicie o Jupyter e execute as células sequencialmente:
 ```bash
